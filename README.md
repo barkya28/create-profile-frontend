@@ -5,7 +5,7 @@ Static HTML/CSS implementation of the "Create Your Profile" page with desktop an
 ## Preview locally
 
 ```bash
-# From /workspace
+# From the repository root
 python3 -m http.server 8080
 # open http://localhost:8080
 ```
@@ -19,7 +19,7 @@ python3 -m http.server 8080
 ## Tech Notes
 
 - Font: Inter (Google Fonts) with fallbacks
-- Layout: Flexbox + CSS Grid
+- Layout: Flexbox + CSS Grid. Paired fields stack below 1024px.
 - Colors, spacing, and typography follow the spec
 - No JavaScript; selects/checkbox styled via CSS only
 
